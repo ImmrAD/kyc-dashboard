@@ -1,36 +1,67 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# KYC Dashboard Project
+
+This project is a front-end implementation of a Know Your Customer (KYC) analytics dashboard, built with Next.js and Tailwind CSS. The goal was to faithfully recreate a provided UI design, focusing on a responsive, component-based architecture and data visualization.
+
+
+
+---
+
+## Tech Stack
+
+-   **Framework:** Next.js 14+ (App Router)
+-   **Language:** TypeScript
+-   **Styling:** Tailwind CSS
+-   **Charting:** Recharts
+-   **Icons:** Lucide React
+-   **Date Handling:** `react-day-picker` & `date-fns`
+
+---
 
 ## Getting Started
 
-First, run the development server:
+Follow these instructions to set up and run the project on your local machine.
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
+### Prerequisites
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Make sure you have **Node.js** (version 18.17 or newer) installed on your system.
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+-   [Download Node.js](https://nodejs.org/)
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+### Installation & Setup
 
-## Learn More
+1.  **Clone the repository** (or download the source code):
+    ```bash
+    git clone [https://github.com/your-username/kyc-dashboard-pro.git](https://github.com/your-username/kyc-dashboard-pro.git)
+    ```
 
-To learn more about Next.js, take a look at the following resources:
+2.  **Navigate into the project directory:**
+    ```bash
+    cd kyc-dashboard-pro
+    ```
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+3.  **Install all the required dependencies:**
+    ```bash
+    npm install
+    ```
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+---
 
-## Deploy on Vercel
+## Running the Application
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+Once the installation is complete, you can start the local development server.
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+1.  **Run the development command:**
+    ```bash
+    npm run dev
+    ```
+
+2.  **Open your browser** and navigate to the following address:
+    [http://localhost:3000](http://localhost:3000)
+
+The application will automatically reload if you make any changes to the source files.
+
+---
+
+## Project Structure
+
+The project follows a standard Next.js App Router structure, organizing files by feature and type for scalability.
